@@ -4,5 +4,9 @@ AFrame is a HTML layer above WebVR that gives a low-cost entry to VR scene creat
 
  * https://aframe.io/docs/guide/
 
+### Hacks
+
+ * `$("a-scene")`
+ * `$("a-scene")[0].stereoRenderer`- the VREffect object
 
 
