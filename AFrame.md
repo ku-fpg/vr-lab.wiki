@@ -9,6 +9,20 @@ AFrame is a HTML layer above WebVR that gives a low-cost entry to VR scene creat
  * `$("a-scene")`
  * `$("a-scene")[0].stereoRenderer`- the VREffect object
 
+### Libraries
+
+#### Hiding the mouse
+
+Called pointerlock?
+
+ * https://sandbox.donmccurdy.com/vr/island/
+
+### Blog
+
+With lots of examples
+
+ * https://aframe.io/blog/
+
 ### github repos
 
  * https://github.com/oscarmarinmiro/aframe-stereo-component aframe.io component to enable separate eye rendering of objects, plus stereo video rendering (full 360 or half dome)
