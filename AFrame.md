@@ -27,4 +27,5 @@ With lots of examples
 
  * https://github.com/oscarmarinmiro/aframe-stereo-component aframe.io component to enable separate eye rendering of objects, plus stereo video rendering (full 360 or half dome)
  * Boilerplate code from https://github.com/ngokevin/aframe-component-boilerplate
+ * template support https://github.com/ngokevin/aframe-template-component
 
