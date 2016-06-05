@@ -1,4 +1,4 @@
-Getting the Lighting a Materials is challenging.
+Getting the lighting and materials correct is challenging in 3D space.
 
 Quote from <https://aframe.io/docs/0.2.0/core/shaders.html#physically-based-shading>
 
