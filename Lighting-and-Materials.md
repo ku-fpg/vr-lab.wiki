@@ -10,3 +10,7 @@ Quote from <https://aframe.io/docs/0.2.0/core/shaders.html#physically-based-shad
 
  * http://www.marmoset.co/toolbag/learn/pbr-practice
  * Charts: https://oc.unity3d.com/index.php/s/dfc9aa1491ff905f589408aa136eab23
+
+![](http://i.imgur.com/xSvmTdJ.png)
+
+(From <http://forum.unity3d.com/threads/standard-shader-issues-and-suggestions.279528/>)
