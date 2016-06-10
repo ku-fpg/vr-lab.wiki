@@ -10,6 +10,9 @@ Read some guides on A-Frame and made the example program.
 Will refine it or make something completely new.
 
 Potential upcoming tasks:
+Start on the room.
+Look at A-Frame extras.
+Take pictures of Kansas Union.
 Mess with Unity project to make a lab out of it.
 Start learning about Raspberry Pi.
 Write documentation for WebVR.
