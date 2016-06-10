@@ -24,6 +24,7 @@ With lots of examples
  * https://aframe.io/blog/
  * http://drawvr.com/
  * http://infiverse.com/
+ * https://aframe.io/aframe/examples/
 
 ### github repos
 
