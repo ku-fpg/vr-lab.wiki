@@ -9,9 +9,14 @@ Made downloadable demo of Senior Design project.
 Read some guides on A-Frame and made the example program.
 Will refine it or make something completely new.
 
+Friday 6/10/2016:
+Found more examples and looked at more demos.
+Started making plans for building the room.
+Read through more documentation for A-Frame, specifically https://aframe.io/docs/0.2.0/guide/ this documentation.
+
 Potential upcoming tasks:
-Start on the room.
 Look at A-Frame extras.
+Start on the room.
 Take pictures of Kansas Union.
 Mess with Unity project to make a lab out of it.
 Start learning about Raspberry Pi.
