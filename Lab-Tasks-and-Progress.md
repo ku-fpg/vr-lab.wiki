@@ -15,6 +15,7 @@ Started making plans for building the room.
 Read through more documentation for A-Frame, specifically https://aframe.io/docs/0.2.0/guide/ this documentation.
 
 Potential upcoming tasks:
+Finish the documentation, starting with primitives next time.
 Look at A-Frame extras.
 Start on the room.
 Take pictures of Kansas Union.
