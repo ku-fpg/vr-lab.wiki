@@ -18,6 +18,7 @@ Potential upcoming tasks:
 Look at A-Frame extras.
 Start on the room.
 Take pictures of Kansas Union.
-Mess with Unity project to make a lab out of it.
+Definitely mess with A-Frame and make a lab out of it.
+Maybe mess with Unity project to make a lab out of it.
 Start learning about Raspberry Pi.
 Write documentation for WebVR.
