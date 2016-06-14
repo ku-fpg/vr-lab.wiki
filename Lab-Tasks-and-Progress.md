@@ -14,12 +14,14 @@ Found more examples and looked at more demos.
 Started making plans for building the room.
 Read through more documentation for A-Frame, specifically https://aframe.io/docs/0.2.0/guide/ this documentation.
 
+Monday 6/13/2016:
+Finished reading the documentation.
+Took pictures of Kansas Union.
+Started on the room.
+
+
 Potential upcoming tasks:
-Finish the documentation, starting with primitives next time.
 Look at A-Frame extras.
-Start on the room.
-Take pictures of Kansas Union.
-Definitely mess with A-Frame and make a lab out of it.
-Maybe mess with Unity project to make a lab out of it.
+Mess with A-Frame and make a lab out of it.
 Start learning about Raspberry Pi.
 Write documentation for WebVR.
