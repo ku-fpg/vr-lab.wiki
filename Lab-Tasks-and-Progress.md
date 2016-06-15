@@ -18,10 +18,9 @@ Monday 6/13/2016:
 Finished reading the documentation.
 Took pictures of Kansas Union.
 Started on the room.
-
+Looked at A-Frame extras and implemented physics.
 
 Potential upcoming tasks:
-Look at A-Frame extras.
 Mess with A-Frame and make a lab out of it.
 Start learning about Raspberry Pi.
 Write documentation for WebVR.
