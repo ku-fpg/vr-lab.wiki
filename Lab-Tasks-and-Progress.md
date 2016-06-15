@@ -21,6 +21,9 @@ Started on the room.
 Looked at A-Frame extras and implemented physics.
 
 Potential upcoming tasks:
+Put the walls up for the room.
+Try making a computer image map.
+Write my own primative.
 Mess with A-Frame and make a lab out of it.
 Start learning about Raspberry Pi.
 Write documentation for WebVR.
