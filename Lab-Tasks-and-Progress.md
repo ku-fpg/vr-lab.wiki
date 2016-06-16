@@ -20,8 +20,12 @@ Took pictures of Kansas Union.
 Started on the room.
 Looked at A-Frame extras and implemented physics.
 
+Wednesday 6/15/2016:
+Worked on the room, and got a few pieces in place.
+Researched primative types in A-Frame.
+Took pictures of a computer, to make a maping of later. 
+
 Potential upcoming tasks:
-Put the walls up for the room.
 Try making a computer image map.
 Write my own primative.
 Mess with A-Frame and make a lab out of it.
