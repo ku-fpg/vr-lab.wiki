@@ -31,9 +31,9 @@ Spent most of the time working on the room that day.
 Wednesday 6/22/2016:
 Made an A-Frame lab.
 Wrote a small amount of documentation for my senior design room program.
-
+Worked on the computer image map, but didn't finish. Erased it from source, because it wasn't working right.
 
 Potential upcoming tasks:
-Try making a computer image map.
+
 Write my own primative.
 Start learning about Raspberry Pi.
