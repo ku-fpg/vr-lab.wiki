@@ -25,9 +25,15 @@ Worked on the room, and got a few pieces in place.
 Researched primative types in A-Frame.
 Took pictures of a computer, to make a maping of later. 
 
+Monday 6/20/2016:
+Spent most of the time working on the room that day.
+
+Wednesday 6/22/2016:
+Made an A-Frame lab.
+Wrote a small amount of documentation for my senior design room program.
+
+
 Potential upcoming tasks:
 Try making a computer image map.
 Write my own primative.
-Mess with A-Frame and make a lab out of it.
 Start learning about Raspberry Pi.
-Write documentation for WebVR.
