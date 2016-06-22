@@ -32,6 +32,7 @@ Wednesday 6/22/2016:
 Made an A-Frame lab.
 Wrote a small amount of documentation for my senior design room program.
 Worked on the computer image map, but didn't finish. Erased it from source, because it wasn't working right.
+Ensured that Senior Design Demo worked properly out of the box.
 
 Potential upcoming tasks:
 
