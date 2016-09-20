@@ -32,3 +32,8 @@ With lots of examples
  * Boilerplate code from https://github.com/ngokevin/aframe-component-boilerplate
  * template support https://github.com/ngokevin/aframe-template-component
  * https://github.com/donmccurdy/aframe-extras
+
+## Example of an component
+
+ * https://github.com/ngokevin/aframe-text-component
+
