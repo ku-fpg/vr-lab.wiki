@@ -26,3 +26,5 @@ AFRAME.registerShader('hello-world-shader', {
 Links
 
 * http://www.songho.ca/opengl/gl_projectionmatrix.html
+* https://www.clicktorelease.com/blog/vertex-displacement-noise-3d-webgl-glsl-three-js
+
