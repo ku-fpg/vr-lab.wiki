@@ -27,4 +27,5 @@ Links
 
 * http://www.songho.ca/opengl/gl_projectionmatrix.html
 * https://www.clicktorelease.com/blog/vertex-displacement-noise-3d-webgl-glsl-three-js
-
+* https://github.com/Jam3/jam3-lesson-webgl-shader-intro
+* https://thebookofshaders.com/
