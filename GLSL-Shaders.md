@@ -29,3 +29,4 @@ Links
 * https://www.clicktorelease.com/blog/vertex-displacement-noise-3d-webgl-glsl-three-js
 * https://github.com/Jam3/jam3-lesson-webgl-shader-intro
 * https://thebookofshaders.com/
+* http://patriciogonzalezvivo.com/2015/glslViewer/
