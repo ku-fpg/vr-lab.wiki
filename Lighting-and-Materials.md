@@ -10,6 +10,7 @@ Quote from <https://aframe.io/docs/0.2.0/core/shaders.html#physically-based-shad
 
  * http://www.marmoset.co/toolbag/learn/pbr-practice
  * Charts: https://oc.unity3d.com/index.php/s/dfc9aa1491ff905f589408aa136eab23
+ * https://seblagarde.wordpress.com/2011/08/17/feeding-a-physical-based-lighting-mode/
 
 ![](http://i.imgur.com/xSvmTdJ.png)
 
