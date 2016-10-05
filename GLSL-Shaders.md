@@ -31,6 +31,7 @@ AFRAME.registerShader('hello-world-shader', {
 * https://thebookofshaders.com/
 * http://patriciogonzalezvivo.com/2015/glslViewer/
 * http://www.opengl-tutorial.org/beginners-tutorials/tutorial-8-basic-shading/
+* http://www.codinglabs.net/article_physically_based_rendering.aspx
 
 ## Other
 
