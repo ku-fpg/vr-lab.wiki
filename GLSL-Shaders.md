@@ -30,6 +30,7 @@ AFRAME.registerShader('hello-world-shader', {
 * https://github.com/Jam3/jam3-lesson-webgl-shader-intro
 * https://thebookofshaders.com/
 * http://patriciogonzalezvivo.com/2015/glslViewer/
+* http://www.opengl-tutorial.org/beginners-tutorials/tutorial-8-basic-shading/
 
 ## Other
 
