@@ -42,3 +42,7 @@ Getting the underlying shaders.
 THREE.ShaderChunk[ 'meshphysical_vert' ]
 THREE.ShaderChunk[ 'meshphysical_frag' ]
 ````
+
+## Models
+
+Bidirectional Reflectance Distribution Function
