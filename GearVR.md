@@ -11,3 +11,7 @@ and <https://developer.android.com/studio/command-line/adb.html#wireless>. Quite
 Also
 
  * https://developer3.oculus.com/documentation/mobilesdk/latest/concepts/mobile-troublesh-device-run-app-outside/
+
+### Setting GearVR Options
+
+ * https://developer3.oculus.com/documentation/mobilesdk/latest/concepts/mobile-localprefs/
