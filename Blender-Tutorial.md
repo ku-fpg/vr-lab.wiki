@@ -1,12 +1,17 @@
 Working through BornCG's [Blender 2.7 Tutorial](https://www.youtube.com/playlist?list=PLda3VoSoc_TR7X7wfblBGiRz-bvhKpGkS)
 
-## #1 : [Navigating in 3D & The Basics #b3d](https://www.youtube.com/watch?v=zHdTUJBs7so)
+## #1 : Navigating in 3D & The Basics #b3d
+
+[![Alt text](https://img.youtube.com/vi/zHdTUJBs7so/0.jpg)](https://www.youtube.com/watch?v=zHdTUJBs7so)
 
  * 
 
 
 
-## #15 : [Linking Objects (Parent/Child)](https://www.youtube.com/watch?v=fPRda2TONCw)
+## #15 : Linking Objects (Parent/Child)
+(https://www.youtube.com/watch?v=fPRda2TONCw)
+
+[![Alt text](https://img.youtube.com/vi/fPRda2TONCw/0.jpg)](https://www.youtube.com/watch?v=fPRda2TONCw)
 
 Keys
 
