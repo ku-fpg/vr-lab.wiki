@@ -1,11 +1,12 @@
-Working through BornCG's tutorial 
+Working through BornCG's [Blender 2.7 Tutorial](https://www.youtube.com/playlist?list=PLda3VoSoc_TR7X7wfblBGiRz-bvhKpGkS)
 
- * https://www.youtube.com/playlist?list=PLda3VoSoc_TR7X7wfblBGiRz-bvhKpGkS
+## #1 : [Navigating in 3D & The Basics #b3d](https://www.youtube.com/watch?v=zHdTUJBs7so)
+
+ * 
 
 
-## Blender 2.7 Tutorial #15 : Linking Objects (Parent/Child)
 
- * https://www.youtube.com/watch?v=fPRda2TONCw&list=PLda3VoSoc_TR7X7wfblBGiRz-bvhKpGkS&index=16
+## #15 : [Linking Objects (Parent/Child)](https://www.youtube.com/watch?v=fPRda2TONCw)
 
 Keys
 
