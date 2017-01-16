@@ -1,5 +1,9 @@
 Working through BornCG's [Blender 2.7 Tutorial](https://www.youtube.com/playlist?list=PLda3VoSoc_TR7X7wfblBGiRz-bvhKpGkS)
 
+## #0 : Introduction #b3d
+
+[![Alt text](https://img.youtube.com/vi/lY6KPrc4uMw/0.jpg)](https://www.youtube.com/watch?v=lY6KPrc4uMw)
+
 ## #1 : Navigating in 3D & The Basics #b3d
 
 [![Alt text](https://img.youtube.com/vi/zHdTUJBs7so/0.jpg)](https://www.youtube.com/watch?v=zHdTUJBs7so)
