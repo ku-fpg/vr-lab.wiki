@@ -60,6 +60,11 @@ Set UNDO to 256 (if you want)
  * E to **extrude**/extend the selected *face*
     * Type numbers for size
     * Don't E then right click (snaps, double edges)
+ * Cntl-R to add cut-**ring** in edit mode
+    * mouse wheel to add more
+    * (left)click to get, (left) click to accept
+    * (left)clock to get, right click to center
+
 
 
 # #15 : Linking Objects (Parent/Child)
