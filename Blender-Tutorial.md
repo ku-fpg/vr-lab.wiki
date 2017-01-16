@@ -94,6 +94,14 @@ Keys
  * P to separate (islands?) 
     * (This retains the joined origin)
 
+# #18 : Edge Slide & Vertex Slide
+
+[![Alt text](https://img.youtube.com/vi/ZH1WLRNrw8g/0.jpg)](https://www.youtube.com/watch?v=ZH1WLRNrw8g)
+
+ * Cntl-V for vertex menu
+    * vertex slide for fine work
+
+
 
 
 
