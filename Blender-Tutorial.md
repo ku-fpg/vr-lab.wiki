@@ -9,6 +9,9 @@ Working through BornCG's tutorial
 
 Keys
 
- * Right-click (select), then shift & right-click.
- * Select parent **last**
- * Cntl-P [Set Parent To], then Object.
+ * Set Parent
+   * Right-click (select), then shift & right-click.
+   * Select parent **last**
+   * Cntl-P [Set Parent To], then Object.
+ * Clear Parent
+   * Alt-P [Clear Parent], then Clear Parent
