@@ -1,10 +1,10 @@
 Working through BornCG's [Blender 2.7 Tutorial](https://www.youtube.com/playlist?list=PLda3VoSoc_TR7X7wfblBGiRz-bvhKpGkS)
 
-## #0 : Introduction #b3d
+# #0 : Introduction #b3d
 
 [![Alt text](https://img.youtube.com/vi/lY6KPrc4uMw/0.jpg)](https://www.youtube.com/watch?v=lY6KPrc4uMw)
 
-## #1 : Navigating in 3D & The Basics #b3d
+# #1 : Navigating in 3D & The Basics #b3d
 
 [![Alt text](https://img.youtube.com/vi/zHdTUJBs7so/0.jpg)](https://www.youtube.com/watch?v=zHdTUJBs7so)
 
@@ -34,7 +34,7 @@ Translate, Scale, Rotate
 
 Turn on: "Emulate Numpad" in "Input" preferences.
 
-## #2 : Understanding the User Interface & Preferences #b3d
+# #2 : Understanding the User Interface & Preferences #b3d
 
 [![Alt text](https://img.youtube.com/vi/qlj_4nlJWpo/0.jpg)](https://www.youtube.com/watch?v=qlj_4nlJWpo)
 
@@ -46,13 +46,23 @@ Turn on: "Emulate Numpad" in "Input" preferences.
 Set "Camera Parent lock"
 Set UNDO to 256 (if you want)
 
-## #3 : Building a Snowman #b3d
+# #3 : Building a Snowman #b3d
 
 [![Alt text](https://img.youtube.com/vi/ywVN__LjuyU/0.jpg)](https://www.youtube.com/watch?v=ywVN__LjuyU)
 
  * Shift-A is "Add Menu" (in Object mode)
 
-## #15 : Linking Objects (Parent/Child)
+# #5 : Intro To Edit Mode #b3d
+
+[![Alt text](https://img.youtube.com/vi/CziKzMDDvHM/0.jpg)](https://www.youtube.com/watch?v=CziKzMDDvHM)
+
+ * [Tab] to switch to/from edit mode
+ * E to **extrude**/extend the selected *face*
+    * Type numbers for size
+    * Don't E then right click (snaps, double edges)
+
+
+# #15 : Linking Objects (Parent/Child)
 
 [![Alt text](https://img.youtube.com/vi/fPRda2TONCw/0.jpg)](https://www.youtube.com/watch?v=fPRda2TONCw)
 
