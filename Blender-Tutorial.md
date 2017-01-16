@@ -7,7 +7,14 @@ Working through BornCG's [Blender 2.7 Tutorial](https://www.youtube.com/playlist
 Keys
  * Scroll in and out to **zoom**
  * middle-mouse and move to **orbit**
+ * shift & middle-mouse to **pan**
+ * 1 to go **front**
+ * 3 to go **right**
+ * 7 to go **top**
+ * Cntl-1 to go **back**, etc
+ * 5 to switch ortho & and perspective
 
+Turn on: "Emulate Numpad" in "Input" preferences.
 
 ## #15 : Linking Objects (Parent/Child)
 
