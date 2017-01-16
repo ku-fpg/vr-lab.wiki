@@ -4,7 +4,11 @@ Working through BornCG's [Blender 2.7 Tutorial](https://www.youtube.com/playlist
 
 [![Alt text](https://img.youtube.com/vi/zHdTUJBs7so/0.jpg)](https://www.youtube.com/watch?v=zHdTUJBs7so)
 
-Keys
+Undo and Remove
+ * Cntl-Z to Undo
+ * x to **delete/remove**
+
+Viewing
  * Scroll in and out to **zoom**
  * middle-mouse and move to **orbit**
  * shift & middle-mouse to **pan**
@@ -13,6 +17,15 @@ Keys
  * 7 to go **top**
  * Cntl-1 to go **back**, etc
  * 5 to switch ortho & and perspective
+
+Translate, Scale, Rotate
+ * right-mouse to **select**
+ * g for **grab**
+ * r for **rotate**
+ * s for **scale**
+ * x/y/z for restricting to a dimension
+ * Shift-x/y/z for extra restrictions
+
 
 Turn on: "Emulate Numpad" in "Input" preferences.
 
