@@ -17,6 +17,7 @@ Viewing
  * 7 to go **top**
  * Cntl-1 to go **back**, etc
  * 5 to switch ortho & and perspective
+ * left-click moves the 3D-cursor, or selects gizmos
 
 Translate, Scale, Rotate
  * right-mouse to **select**
