@@ -50,7 +50,7 @@ Set UNDO to 256 (if you want)
 
 [![Alt text](https://img.youtube.com/vi/ywVN__LjuyU/0.jpg)](https://www.youtube.com/watch?v=ywVN__LjuyU)
 
-
+ * Shift-A is "Add Menu" (in Object mode)
 
 ## #15 : Linking Objects (Parent/Child)
 
