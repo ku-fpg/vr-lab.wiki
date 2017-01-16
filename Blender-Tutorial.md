@@ -34,6 +34,13 @@ Translate, Scale, Rotate
 
 Turn on: "Emulate Numpad" in "Input" preferences.
 
+## #2 : Understanding the User Interface & Preferences #b3d
+
+[![Alt text](https://img.youtube.com/vi/qlj_4nlJWpo/0.jpg)](https://www.youtube.com/watch?v=qlj_4nlJWpo)
+
+ * t for 3D View **left** sidebar/tool shelf
+ * n for 3D View **right** sidebar/properties
+
 ## #15 : Linking Objects (Parent/Child)
 
 [![Alt text](https://img.youtube.com/vi/fPRda2TONCw/0.jpg)](https://www.youtube.com/watch?v=fPRda2TONCw)
