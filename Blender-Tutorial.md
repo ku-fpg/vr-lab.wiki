@@ -43,6 +43,9 @@ Turn on: "Emulate Numpad" in "Input" preferences.
  * drag top-right hashes to open new view/window
  * drag top-right hashes into above/beside to merge (This might involve making a curve shape)
 
+Set "Camera Parent lock"
+Set UNDO to 256 (if you want)
+
 ## #15 : Linking Objects (Parent/Child)
 
 [![Alt text](https://img.youtube.com/vi/fPRda2TONCw/0.jpg)](https://www.youtube.com/watch?v=fPRda2TONCw)
