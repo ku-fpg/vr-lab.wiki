@@ -4,12 +4,12 @@ Working through BornCG's [Blender 2.7 Tutorial](https://www.youtube.com/playlist
 
 [![Alt text](https://img.youtube.com/vi/zHdTUJBs7so/0.jpg)](https://www.youtube.com/watch?v=zHdTUJBs7so)
 
- * 
-
+Keys
+ * Scroll in and out to **zoom**
+ * middle-mouse and move to **orbit**
 
 
 ## #15 : Linking Objects (Parent/Child)
-(https://www.youtube.com/watch?v=fPRda2TONCw)
 
 [![Alt text](https://img.youtube.com/vi/fPRda2TONCw/0.jpg)](https://www.youtube.com/watch?v=fPRda2TONCw)
 
