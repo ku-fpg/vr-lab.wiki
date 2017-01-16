@@ -100,6 +100,8 @@ Keys
 
  * Cntl-V for vertex menu
     * vertex slide for fine work
+ * Alt and edge select selects a **loop*
+
 
 
 
