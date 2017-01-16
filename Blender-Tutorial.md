@@ -79,7 +79,7 @@ Keys
 
  * Set Parent
    * Right-click (select), then shift & right-click.
-   * Select parent **last**
+     * (Remember to select parent **last**)
    * Cntl-P [Set Parent To], then Object.
  * Clear Parent
    * Alt-P [Clear Parent], then Clear Parent
