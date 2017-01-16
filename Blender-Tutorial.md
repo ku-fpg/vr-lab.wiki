@@ -40,6 +40,8 @@ Turn on: "Emulate Numpad" in "Input" preferences.
 
  * t for 3D View **left** sidebar/tool shelf
  * n for 3D View **right** sidebar/properties
+ * drag top-right hashes to open new view/window
+ * drag top-right hashes into above/beside to merge (This might involve making a curve shape)
 
 ## #15 : Linking Objects (Parent/Child)
 
