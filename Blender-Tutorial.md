@@ -46,6 +46,12 @@ Turn on: "Emulate Numpad" in "Input" preferences.
 Set "Camera Parent lock"
 Set UNDO to 256 (if you want)
 
+## #3 : Building a Snowman #b3d
+
+[![Alt text](https://img.youtube.com/vi/ywVN__LjuyU/0.jpg)](https://www.youtube.com/watch?v=ywVN__LjuyU)
+
+
+
 ## #15 : Linking Objects (Parent/Child)
 
 [![Alt text](https://img.youtube.com/vi/fPRda2TONCw/0.jpg)](https://www.youtube.com/watch?v=fPRda2TONCw)
