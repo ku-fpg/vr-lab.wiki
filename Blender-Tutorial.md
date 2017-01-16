@@ -83,3 +83,17 @@ Keys
    * Cntl-P [Set Parent To], then Object.
  * Clear Parent
    * Alt-P [Clear Parent], then Clear Parent
+
+# #16 : Joining & Separating Objects
+
+[![Alt text](https://img.youtube.com/vi/FIfwMEDMGz8/0.jpg)](https://www.youtube.com/watch?v=FIfwMEDMGz8)
+
+ * Cntl-J, after selecting both
+    * The last one selected becomes the origin of the new joined object
+ * L for island select
+ * P to separate (islands?) 
+    * (This retains the joined origin)
+
+
+
+
