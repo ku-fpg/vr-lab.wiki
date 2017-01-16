@@ -65,7 +65,11 @@ Set UNDO to 256 (if you want)
     * (left)click to get, (left) click to accept
     * (left)clock to get, right click to center
 
+# #6 : Box Modelling a Cartoon Head #b3d
 
+[![Alt text](https://img.youtube.com/vi/ifFD8iD976g/0.jpg)](https://www.youtube.com/watch?v=ifFD8iD976g)
+
+ * I to **insert** (make a indented/outdented sub-face)
 
 # #15 : Linking Objects (Parent/Child)
 
