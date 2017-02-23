@@ -5,3 +5,4 @@
 * .mtl
 
     * http://paulbourke.net/dataformats/mtl/
+    * http://www.fileformat.info/format/material/
