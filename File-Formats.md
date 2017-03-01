@@ -7,3 +7,7 @@
 
     * http://paulbourke.net/dataformats/mtl/
     * http://www.fileformat.info/format/material/
+
+ * .obj+.mtl example
+
+    * https://gist.github.com/noonat/1131091
