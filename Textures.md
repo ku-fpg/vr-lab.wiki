@@ -29,3 +29,4 @@ There are difference "texture" maps. The position on a map is given in UV direct
 
  * https://www.pluralsight.com/blog/film-games/understanding-difference-texture-maps
  * http://www.digitaltutors.com/tutorial/713-CG101-Texturing
+ * https://www.reallusion.com/iClone/help/iclone3/15_Multiple_Channel_Texture_Mapping/Types_of_maps.htm
