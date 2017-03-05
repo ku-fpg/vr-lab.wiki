@@ -19,11 +19,11 @@ There are difference "texture" maps. The position on a map is given in UV direct
 # Normal Maps
 
  * These give changes to the normals, on a point by point basis
- * R2 -> (0..1,0..1,0..1)`, often use RGB channels
+ * `R2 -> (0..1,0..1,0..1)`, often use RGB channels
 
 # Transparency Map
 
- * R2 -> alpha
+ * `R2 -> alpha channel (0..1)`
 
 # Links
 
