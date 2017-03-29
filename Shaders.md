@@ -7,3 +7,5 @@ Tutorials about Shaders
 Concepts
 
  * https://en.wikipedia.org/wiki/Cornell_box
+ * http://stackoverflow.com/questions/8632550/how-does-the-default-glsl-shaders-look-like-for-version-330
+
