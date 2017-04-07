@@ -13,6 +13,7 @@ Mouse
 
 Keys
  * F - **focus** on selected item
+ * Shift-Space - start game mode
 
 Notes
  * Click on transform inside inspector; can reset transforms
